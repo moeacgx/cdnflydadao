@@ -1,0 +1,39 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.orig
+
+# Editors/IDE
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# PHP
+vendor/
+composer.lock
+
+# Node (not used, but common)
+node_modules/
+
+# OS/archives
+*.tar.gz
+*.zip
+*.7z
+
+# Runtime
+*.pid
+*.sock
+coverage/
